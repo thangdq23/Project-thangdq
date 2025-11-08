@@ -8,6 +8,7 @@ import {
   SearchOutlined,
 } from "@ant-design/icons";
 import axios from "axios";
+import GenreForm from "./GenreForm";
 
 const { Title } = Typography;
 
